@@ -1,0 +1,30 @@
+# Python virtual environments
+.venv/
+.venv-voxcpm/
+venv/
+env/
+
+# Cloned upstream repo (get it from https://github.com/OpenBMB/VoxCPM)
+VoxCPM/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Generated audio output (run gen_demo.py to create your own)
+*.wav
+
+# Logs
+*.log
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Model cache (downloaded automatically on first run)
+pretrained_models/
+*.safetensors
+*.pth
